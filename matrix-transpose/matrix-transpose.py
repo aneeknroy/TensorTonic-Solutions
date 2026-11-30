@@ -9,6 +9,7 @@ def matrix_transpose(A: list) -> np.ndarray:
     rows = len(A)
     columns = len(A[0])
 
+    # setup dummy array
     fin = np.zeros((columns, rows), dtype=float)
 
     for i in range(len(A)):
